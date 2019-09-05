@@ -22,15 +22,15 @@ $ rpm --eval %{?dist}
 | Macro | Definition | Comment |
 | :--   | :--        | :--     |
 | `%setup -q` | `rm -rf <package>-<version>` (simplified) | Remove the existing directory |
-| %{_prefix} | /usr |  |
-| %{_localstatedir} | /var |  |
-| %{_sysconfdir} | /etc |  |
-| %{_datarootdir} | /usr/share |  |
-| %{_datadir} | %{_datarootdir} |  |
-| %{_bindir} | /usr/bin |  |
-| %{__make} | /usr/bin/make |  |
-| %{__install} | /usr/bin/install |  |
-| %{buildroot} | ~/rpmbuild/BUILDROOT/%{name}-%{version}-%{release}.x86_64 | x86_64 can change with different architecture |
+| `%{_prefix}` | `/usr` |  |
+| `%{_localstatedir}` | `/var` |  |
+| `%{_sysconfdir}` | `/etc` |  |
+| `%{_datarootdir}` | `/usr/share` |  |
+| `%{_datadir}` | `%{_datarootdir}` |  |
+| `%{_bindir}` | `/usr/bin` |  |
+| `%{__make}` | `/usr/bin/make` |  |
+| `%{__install}` | `/usr/bin/install` |  |
+| `%{buildroot}` | `~/rpmbuild/BUILDROOT/%{name}-%{version}-%{release}.x86_64` | x86_64 can change on a different architecture |
 
 Learn more at [Fedora Packaging Guidelines](https://docs.fedoraproject.org/en-US/packaging-guidelines/RPMMacros/)
 
