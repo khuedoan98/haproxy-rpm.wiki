@@ -3,6 +3,7 @@
 | Directive | Definition |
 | :-------- | :--------- |
 | Name | Base name of the package |
+| Group | The [Packaging group](https://fedoraproject.org/wiki/RPMGroups) this package belongs to |
 | Version | Upstream version number |
 | Release | Number of times this version of the software was released. Normally, set the initial value to 1%{?dist} (release and distro, see [Macros](#macros) section for more information), and increment it with each new release of the package |
 | Summary | Brief. one line summary of the package |
