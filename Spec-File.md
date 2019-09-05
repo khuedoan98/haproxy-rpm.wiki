@@ -39,3 +39,7 @@ make install DESTDIR=%{buildroot}
 %changelog
 
 ```
+
+Read [Macros](./Macros) chapter for explaination about `1%{?dist}`, `%{?_smp_mflags}`, `%{buildroot}`
+
+Read Items chapters for explaination about `%prep`, `setup`, `%configure`...
