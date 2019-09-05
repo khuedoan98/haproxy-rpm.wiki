@@ -2,9 +2,9 @@
   * [Prerequisites](./Prerequisites)
   * [Directories](./Directories)
   * [Spec File](./Spec-File)
-  * [Macros](./Macros)
-  * [Preamble Items](./Preamble-Items)
-  * [Body Items](./Body-Items)
+    * [Macros](./Macros)
+    * [Preamble Items](./Preamble-Items)
+    * [Body Items](./Body-Items)
   * [Building](./Building)
 
 
