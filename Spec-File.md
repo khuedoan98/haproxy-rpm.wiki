@@ -9,7 +9,7 @@ Vim will create a skeleton for the spec file
 ```yaml
 Name:
 Version:
-Release:	1%{?dist}
+Release:    1%{?dist}
 Summary:
 Group:
 License:
