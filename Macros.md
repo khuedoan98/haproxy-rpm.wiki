@@ -17,6 +17,37 @@ $ rpm --eval %{?dist}
 .el7
 ```
 
-Frequently used macros:
+## Frequently used macros:
 
 | Macro | Definition | Comment |
+| :--   | :--        | :--     |
+|  |  |  |
+
+## Defining Your Own Macros
+
+You can define your own macros, use:
+
+```yaml
+%global <name>[(opts)] <body>
+```
+
+Older RPM SPEC files may use the following macro pattern:
+
+```yaml
+%define <name> <body>
+```
+
+The differences between `%define` and `%global` macros are as follows:
+
+- `%define` has local scope, which means that it applies only to a specified part of a SPEC file. In addition, the body of a %define macro is expanded when used—​it is lazily evaluated.
+- `%global` has global scope, which means that it applies to an entire SPEC file. In addition, the body of a %global macro is expanded at definition time.
+
+Examples:
+
+```yaml
+%global githash abc1234
+%define haproxy_user haproxy
+```
+
+**Macros are always evaluated, even in comments**.
+To comment out macro, use `%%`. For example: `%%global`
