@@ -9,5 +9,5 @@
 yum install pcre2-devel zlib-devel openssl-devel systemd-devel
 
 # Create the actual RPM package
-rpmbuild -bb haproxy.spec
+rpmbuild --undefine=_disable_source_fetch -ba haproxy.spec
 ```
