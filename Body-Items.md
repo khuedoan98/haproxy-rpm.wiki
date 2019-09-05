@@ -18,19 +18,14 @@ Example:
 
 ```yaml
 %description
-HAProxy is a TCP/HTTP reverse proxy which is particularly suited for high
-availability environments. Indeed, it can:
- - route HTTP requests depending on statically assigned cookies
- - spread load among several servers while assuring server persistence
-   through the use of HTTP cookies
- - ...
+HAProxy is a TCP/HTTP reverse proxy which is particularly suited for high availability environments.
 
 %prep
 %setup -q
 
 %build
 
-%{__make} %{?_smp_mflags} CPU="generic" TARGET="linux-glibc" USE_CRYPT_H=1 USE_SYSTEMD=1 USE_LINUX_TPROXY=1 USE_GETADDRINFO=1
+%{__make} %{?_smp_mflags} CPU="generic" TARGET="linux-glibc"
 
 %install
 %{__make} install-bin DESTDIR=%{buildroot} PREFIX=%{_prefix} TARGET="linux2628"
