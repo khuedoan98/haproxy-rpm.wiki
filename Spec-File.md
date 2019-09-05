@@ -2,9 +2,17 @@
 
 We will use HAProxy as an example for this RPM packaging guide
 
-Create a spec file with `vim rpmbuild/SPECS/haproxy.spec`
+Create a spec file with `vim ~/rpmbuild/SPECS/haproxy.spec`
 
 Vim will create a skeleton for the spec file
+
+Or you can use `rpmdev-newspec` to create a spec file:
+
+```sh
+$ cd ~/rpmbuild/SPECS
+$ rpmdev-newspec haproxy
+haproxy.spec created; type minimal, rpm version >= 4.11.
+```
 
 ```yaml
 Name:

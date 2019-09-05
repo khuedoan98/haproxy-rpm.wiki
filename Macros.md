@@ -16,3 +16,7 @@ $ rpm --eval %{_prefix}
 $ rpm --eval %{?dist}
 .el7
 ```
+
+Frequently used macros:
+
+| Macro | Definition | Comment |
