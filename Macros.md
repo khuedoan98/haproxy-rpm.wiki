@@ -21,7 +21,7 @@ $ rpm --eval %{?dist}
 
 | Macro | Definition | Comment |
 | :--   | :--        | :--     |
-|  |  |  |
+| `%setup -q` | `rm -rf <package>-<version>` (simplified) | Remove the existing directory |
 
 ## Defining Your Own Macros
 
